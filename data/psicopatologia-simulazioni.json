@@ -1,0 +1,263 @@
+{
+ "materia": "Psicopatologia dello sviluppo",
+ "casi": [
+  {
+   "id": "e3",
+   "fascia": "0-6",
+   "esame": true,
+   "testo": "Caso 3 (bambini piccoli, fascia prescolare). Genitori adottivi con bambino di 3 anni e mezzo, adottato da un anno dal Brasile, non riesce a staccarsi dalla madre nel momento in cui deve entrare alla scuola dell'infanzia, dove è stato inserito da un mese. Le insegnanti hanno notato che sta molto appartato, non socializza e gioca prevalentemente da solo. Dopo il distacco piange a lungo e si consola solo se preso in braccio da una delle insegnanti, da lui preferita. A casa invece non sembrano esserci particolari problemi e al parco gioca con gli altri bambini. I genitori si rivolgono allo psicologo del centro adozioni della ASL che li ha seguiti nel percorso adottivo.",
+   "chiavi": [
+    "Il sintomo compare solo a scuola e al distacco (a casa e al parco sta bene): il problema è nel contesto",
+    "Si consola con l'insegnante preferita = capacità di legame: spiegare perché NON è un disturbo dell'attaccamento",
+    "Storia adottiva: la separazione riattiva l'abbandono; includere il padre; ruolo dello psicologo già noto alla famiglia"
+   ],
+   "modello": [
+    "Caso 3 · Scheda lampo",
+    "Elaborato F"
+   ]
+  },
+  {
+   "id": "e4",
+   "fascia": "0-6",
+   "esame": true,
+   "testo": "Caso 4. Telefona il padre di un bambino di 4 anni, preoccupato per l'imminente separazione dalla moglie, che sarà consensuale, ma teme che il figlio possa reagire male. Anche la madre è preoccupata ma lui, soprattutto, è in ansia perché in futuro potrà stare meno con il bimbo, al quale è molto legato. Concordano sulla decisione di chiedere una consultazione psicologica e vorrebbero fosse visto anche il bambino, che è figlio unico. Secondo loro il bimbo non ha compreso la situazione perché non li ha mai visti litigare. Quindi vorrebbero prepararlo nel migliore dei modi «per non farlo soffrire».",
+   "chiavi": [
+    "Nessun sintomo: consulenza di accompagnamento a una transizione, non diagnosi del bambino",
+    "«Non ci ha mai visti litigare» = negazione; «per non farlo soffrire» = razionalizzazione",
+    "Ansia del padre proiettata sul figlio; verità detta insieme; valutare se e quanto vedere il bambino"
+   ],
+   "modello": [
+    "Caso 4 · Scheda lampo",
+    "Elaborato G"
+   ]
+  },
+  {
+   "id": "c1",
+   "fascia": "0-3",
+   "esame": false,
+   "testo": "Telefona la madre di Giacomo, 18 mesi: da circa tre settimane si sveglia ogni notte urlando, con pianto prolungato e difficile da consolare; il giorno dopo non ricorda nulla e sta bene. Prima non c'erano problemi e al nido (da 8 mesi, alla ripresa del lavoro materno) va bene. I genitori sono medici, la madre è pediatra. La madre accenna, con la voce rotta, a «un periodo difficile»: tre anni fa è morto in culla il primo figlio, a tre mesi, e da un mese hanno scoperto una nuova gravidanza non pianificata.",
+   "chiavi": [
+    "Terrore notturno (amnesia, non consolabile) distinto dall'incubo; escludere cause organiche",
+    "Lutto non elaborato + nuova gravidanza + la notte è il momento in cui è morto il fratello",
+    "Genitori medici: razionalizzazione/medicalizzazione; attivare il padre; consulenza ai genitori, niente test"
+   ],
+   "modello": [
+    "Caso 1 – Giacomo",
+    "Elaborato B"
+   ]
+  },
+  {
+   "id": "c2",
+   "fascia": "4-6",
+   "esame": false,
+   "testo": "Elena ha 5 anni ed è cardiopatica: ricoveri ripetuti e due interventi (l'ultimo 3 mesi fa). Da qualche settimana è irrequieta, aggressiva con i bambini più piccoli della scuola dell'infanzia (dove andava volentieri) e molto gelosa del fratellino di 3 anni, verso cui prima era protettiva. Telefona il papà, dopo un colloquio congiunto con le insegnanti, che hanno consigliato la consulenza.",
+   "chiavi": [
+    "Disturbo reattivo a stress medico (ricoveri, interventi, procedure)",
+    "Identificazione con l'aggressore (gioco dell'ospedale), spostamento, formazione reattiva nella gelosia",
+    "Raccordo con scuola e cardiologo; parlare apertamente dell'intervento; non iperproteggere"
+   ],
+   "modello": [
+    "Caso 2 – Elena",
+    "Elaborato C"
+   ]
+  },
+  {
+   "id": "c3",
+   "fascia": "7-10",
+   "esame": false,
+   "testo": "Davide ha 8 anni e mezzo. È figlio unico, molto desiderato e atteso; incubi notturni da quando ha assistito all'incidente di un compagno di classe in scooter (tamponato violentemente da un'auto) insieme alla madre; sul momento «sangue freddo», non ha pianto, ha rassicurato il compagno in attesa dell'ambulanza; sintomi a ~10 giorni dall'evento. Genitori impiegati, invio dal medico di famiglia, rivolti subito allo psicologo.",
+   "chiavi": [
+    "Reazione post-traumatica acuta: incubi a ~10 giorni, «sangue freddo» iniziale = negazione/scotomizzazione",
+    "Gioco di rievocazione e coazione a ripetere; disegna la paura/il sogno",
+    "Ansia dei genitori (figlio unico desiderato, madre presente); se > 1-2 mesi psicoterapia breve"
+   ],
+   "modello": [
+    "Caso 3 – Davide",
+    "Elaborato D"
+   ]
+  },
+  {
+   "id": "c4",
+   "fascia": "11-14",
+   "esame": false,
+   "testo": "Clara ha 13 anni. Ripete la seconda media; problemi di attenzione e comportamento già dal primo anno; adottata alla nascita (madre 45, padre 50 anni all'epoca), unica figlia, genitori infermieri; dall'anno scorso aggressiva con i genitori, li accusa di non essere i suoi veri genitori, ribelle, non studia, sfida le regole, orari di rientro non rispettati, frequenta compagnie «poco raccomandabili» e usa alcol e cannabis. Servizi sociali coinvolti, valutano una segnalazione al Tribunale per i Minorenni; l'assistente sociale invia i genitori al consultorio; Clara, già incontrata una volta, si è mostrata disponibile a vedere una psicologa donna.",
+   "chiavi": [
+    "Crisi adolescenziale in adozione: «non siete i miei veri genitori» come test del legame",
+    "Mandato e riservatezza con servizi/Tribunale: consultazione ≠ perizia; invio semi-coatto",
+    "Disturbo ≥ 1 anno → psicoterapia + sostegno genitori; valutare sostanze e rischio; niente gioco «da piccola»"
+   ],
+   "modello": [
+    "Caso 4 – Clara",
+    "Elaborato E"
+   ]
+  },
+  {
+   "id": "a1",
+   "fascia": "0-3",
+   "esame": false,
+   "testo": "Telefona una mamma: la bambina di 10 mesi si sveglia 4-5 volte per notte e si calma solo in braccio. La signora riprende il lavoro tra due settimane, è sfinita e piange spesso. Il papà viaggia per lavoro, nonni lontani.",
+   "chiavi": [
+    "Disturbo del sonno + rientro al lavoro: prova di separazione/base sicura",
+    "Escludere cause organiche; depressione perinatale materna (stanchezza, pianto)",
+    "Coinvolgere il padre che viaggia; solo genitori, niente test"
+   ],
+   "modello": [
+    "Caso A1"
+   ]
+  },
+  {
+   "id": "a2",
+   "fascia": "0-3",
+   "esame": false,
+   "testo": "I genitori riferiscono che da 2 mesi, da quando è nato il fratellino, Matteo ha ripreso il pannolino, chiede il biberon, fa i capricci e al nido ha morso un compagno. «Prima era autonomo».",
+   "chiavi": [
+    "Disturbo reattivo alla nascita del fratello: regressione e gelosia",
+    "Il morso al nido come aggressività da gelosia; prognosi favorevole",
+    "Osservare la madre (depressione dopo il parto)"
+   ],
+   "modello": [
+    "Caso A2"
+   ]
+  },
+  {
+   "id": "a3",
+   "fascia": "0-3",
+   "esame": false,
+   "testo": "I genitori sono preoccupati: Leonardo non dice parole, evita lo sguardo, si dondola, allinea le macchinine e non reagisce quando la madre esce dalla stanza. La pediatra ha detto «aspettiamo». Il nido segnala isolamento.",
+   "chiavi": [
+    "Non è consultazione leggera: sospetto disturbo pervasivo/spettro autistico",
+    "Differenziali: ipoacusia, deprivazione, disturbo del linguaggio, attaccamento",
+    "Osservare, restituire con cautela e INVIARE a centro specialistico (non «aspettiamo»)"
+   ],
+   "modello": [
+    "Caso A3"
+   ]
+  },
+  {
+   "id": "b1",
+   "fascia": "4-6",
+   "esame": false,
+   "testo": "Da 3 mesi, da quando ha cambiato scuola dell'infanzia, Andrea non parla con le maestre e i compagni; a casa parla normalmente. Le insegnanti consigliano consulenza. Telefona la madre; il padre «non pensa sia un problema».",
+   "chiavi": [
+    "Mutismo selettivo in esordio (3 mesi, cambio scuola): il problema è nel contesto",
+    "Intervento precoce: il guadagno secondario può radicarlo",
+    "Padre che minimizza: attivarlo; differenziali timidezza e disturbo del linguaggio"
+   ],
+   "modello": [
+    "Caso B1"
+   ]
+  },
+  {
+   "id": "b2",
+   "fascia": "4-6",
+   "esame": false,
+   "testo": "Da 2 mesi Giulia, che era asciutta da anni, si bagna di notte e a volte di giorno; da 3 mesi i genitori sono separati e lei vive con la madre e vede il padre nel fine settimana. Telefona la madre, il padre è reperibile.",
+   "chiavi": [
+    "Enuresi secondaria reattiva alla separazione: regressione",
+    "Escludere cause organiche; non punire; atteggiamento dei genitori",
+    "Bambina 2-3 volte (casa, famiglia incantata); mantenere il padre presente"
+   ],
+   "modello": [
+    "Caso B2"
+   ]
+  },
+  {
+   "id": "b3",
+   "fascia": "4-6",
+   "esame": false,
+   "testo": "Da 2 mesi Luca ha il terrore dei cani, non vuole uscire al parco, a volte vomita prima di uscire; non c'è stato alcun morso. La madre è molto ansiosa e ha paura dei cani; esprime di essere «in ansia anche per tutto il resto».",
+   "chiavi": [
+    "Fobia con spostamento (nessun morso): angoscia spostata su un oggetto",
+    "Ansia materna trasmessa («in ansia per tutto»): sostegno alla madre",
+    "La sola consultazione raramente basta: psicoterapia breve"
+   ],
+   "modello": [
+    "Caso B3"
+   ]
+  },
+  {
+   "id": "c1",
+   "fascia": "7-10",
+   "esame": false,
+   "testo": "Da 4 mesi Marco ha mal di pancia quasi ogni mattina prima di andare a scuola, a volte vomita; il pediatra ha escluso cause organiche. A scuola non ci sono problemi, i genitori litigano spesso. Telefona la madre.",
+   "chiavi": [
+    "Somatizzazione/conversione: mal di pancia, cause organiche escluse",
+    "Genitori che litigano: famiglia «psicosomatica»; differenziale fobia scolare",
+    "Sintomo ≥ 4 mesi: prognosi cauta, probabile psicoterapia"
+   ],
+   "modello": [
+    "Caso C1"
+   ]
+  },
+  {
+   "id": "c2",
+   "fascia": "7-10",
+   "esame": false,
+   "testo": "Da 3 mesi, dopo la morte della nonna materna che la accudiva ogni pomeriggio, Anna è triste, isolata, ha un calo dei voti e non vuole parlare. La madre è molto provata. Telefona il padre.",
+   "chiavi": [
+    "Lutto della nonna con depressione reattiva (equivalenti depressivi)",
+    "Madre in lutto: sostegno ai genitori; telefona il padre",
+    "Differenziali: depressione, ansia da separazione, post-traumatico"
+   ],
+   "modello": [
+    "Caso C2"
+   ]
+  },
+  {
+   "id": "c3",
+   "fascia": "7-10",
+   "esame": false,
+   "testo": "Da 2 mesi Davide ha tic motori (ammicca, scuote la testa) e a volte un colpo di tosse; è un bambino perfezionista, molto bravo a scuola, con genitori esigenti. Telefona la madre; il padre «ha sempre avuto i tic anche lui».",
+   "chiavi": [
+    "Disturbo transitorio da tic: rabbia repressa scaricata per via motoria",
+    "Perfezionismo e genitori esigenti; padre con tic (componente familiare)",
+    "Difese: controllo, razionalizzazione; prognosi cauta"
+   ],
+   "modello": [
+    "Caso C3"
+   ]
+  },
+  {
+   "id": "d1",
+   "fascia": "11-14",
+   "esame": false,
+   "testo": "Genitori separati da 2 anni; Riccardo vive con la madre, passa ore in camera con i videogiochi, risponde a monosillabi, ha calo scolastico e litigi continui. Telefona la madre; il padre «non sa più come parlargli».",
+   "chiavi": [
+    "Preadolescente chiuso: niente gioco/disegno da piccoli; colloquio, albero, carte o console",
+    "Garantire riservatezza e alleanza; valutare depressione e rischio autolesivo",
+    "Padre «non sa più come parlargli»: sostegno ai genitori"
+   ],
+   "modello": [
+    "Caso D1"
+   ]
+  },
+  {
+   "id": "d2",
+   "fascia": "11-14",
+   "esame": false,
+   "testo": "I genitori sono allarmati: Elisa ha paura di toccare le maniglie, si lava le mani di continuo, conta fino a dieci prima di uscire e non sopporta il rumore delle posate. Da 5 mesi. Spesso arrabbiata, giudica severamente i genitori.",
+   "chiavi": [
+    "Disturbo ossessivo in esordio: rituali come difese rigide; presa in carico precoce",
+    "Test proiettivi/scarabocchio per farla parlare; rabbia non espressa",
+    "Cure prolungate, non solo consultazione"
+   ],
+   "modello": [
+    "Caso D2"
+   ]
+  },
+  {
+   "id": "d3",
+   "fascia": "11-14",
+   "esame": false,
+   "testo": "Separazione molto conflittuale da 3 anni. Tommaso vive con la madre e da 6 mesi rifiuta di vedere il padre, che vuole «ottenere il giudice». Il tribunale suggerisce un percorso psicologico. Telefona la madre, i genitori non si parlano.",
+   "chiavi": [
+    "Separazione conflittuale: lealtà divisa, Tommaso strumento del conflitto",
+    "Chiarire il ruolo: consultazione terapeutica, NON CTU/perizia",
+    "Genitori che non si parlano: incontrarli separatamente; capire le ragioni reali del rifiuto"
+   ],
+   "modello": [
+    "Caso D3"
+   ]
+  }
+ ]
+}

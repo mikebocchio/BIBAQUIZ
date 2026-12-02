@@ -50,6 +50,8 @@ async function loadAll() {
     for (const f of man.materie) {
       try { list.push(normalize(await (await fetch('data/' + f, { cache: 'no-cache' })).json(), f)); } catch (e) { console.warn('errore', f, e); }
     }
+    GUIDES = await loadGuides(man.guide);
+    SIMS = await loadSims(man.simulazioni);
   } catch (e) { console.warn('manifest non caricato (apri da un server, non da file://)', e); }
   for (const imp of S.imported) { const n = normalize(imp); const i = list.findIndex(x => x.slug === n.slug); if (i >= 0) list[i] = n; else list.push(n); }
   SUBJECTS = list;
@@ -106,9 +108,14 @@ function showPicker() {
 }
 function closePicker() { picker = false; $('#picker')?.remove(); home(); }
 
+const guidesHTML = () => (GUIDES.length || SIMS.length) ? `<div class="sech">Psicopatologia</div><div class="modes">${GUIDES.map((g, i) =>
+  `<button class="btn mode" data-act="guide" data-v="${i}"><span class="ic">📖</span><span><b>${esc(g.titolo)}</b><small>${esc(g.sotto)}${g.sotto ? ' · ' : ''}${gDone(g)}/${g.pagine.length} pagine studiate</small></span></button>`).join('')}
+  ${SIMS.length ? `<button class="btn mode primary" data-act="simhome"><span class="ic">⏱️</span><span><b>Simulazione d'esame${S.sim?.run ? ' · IN CORSO' : ''}</b><small>${SIMS.length} casi clinici · timer 90' · checklist e modello${S.sim?.hist?.length ? ' · ' + S.sim.hist.length + ' svolte' : ''}</small></span></button>` : ''}</div>` : '';
+
 function home() {
   G = null;
   const s = curSubj();
+  if (!s && GUIDES.length) return render(`<div class="hero"><h1>BibaQuiz</h1></div>${guidesHTML()}`);
   if (!s) {
     return render(`<div class="hero"><h1>BibaQuiz</h1></div>
       <div class="card center"><p>Nessuna materia caricata.</p><p class="muted small">Se hai aperto il file direttamente dal computer, usa un server (o il sito online), oppure importa un file JSON.</p>
@@ -126,6 +133,7 @@ function home() {
     <button class="btn mode" data-act="poolgo" ${nPool ? '' : 'disabled'}><span class="ic">🎯</span><span><b>Errori da ripassare · ${nPool}</b><small>Esce dalla pool dopo ${S.settings.poolExit} giuste di fila</small></span></button>
     <button class="btn mode" data-act="exam"><span class="ic">📝</span><span><b>Verifica · ${Math.min(S.settings.nVer, nSel)} domande</b><small>${last ? 'Ultimo voto: ' + last.grade + '/30' : 'Voto finale in trentesimi'}</small></span></button>
   </div>
+  ${guidesHTML()}
   <div class="row between" style="margin-top:18px">
     <button class="btn ghost small" data-act="stats">📊 Storico</button>
     <button class="btn ghost small" data-act="settings">⚙️ Impostazioni</button>

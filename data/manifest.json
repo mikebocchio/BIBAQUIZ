@@ -1,1 +1,8 @@
-﻿{ "materie": ["psicologia-educazione.json"] }
+﻿{
+  "materie": ["psicologia-educazione.json"],
+  "simulazioni": "psicopatologia-simulazioni.json",
+  "guide": [
+    { "file": "psicopatologia-guida.md", "titolo": "Psicopatologia · Guida al caso d'esame", "sottotitolo": "Metodo, casi svolti, elaborati da 90 minuti" }
+  ]
+}
+
